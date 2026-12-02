@@ -41,7 +41,11 @@ func Example_successorAdapters() {
 	finland, _ := country.Parse("FI")
 	typeMap := pgtype.NewMap()
 	internationalpostgres.Register(typeMap)
-	dataType, _ := typeMap.TypeForValue(finland)
+	dataType, ok := typeMap.TypeForValue(finland)
+	if !ok {
+		fmt.Println("country type is not registered")
+		return
+	}
 
 	ctx, _ := validation.NewContext(validation.DefaultLimits())
 	report := internationalvalidation.Country().Validate(ctx, "FI")
