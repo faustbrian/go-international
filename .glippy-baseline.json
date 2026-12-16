@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "exit-after-defer",
+      "path": "cmd/international-generate/main.go",
+      "message_key": "exit-after-defer",
+      "source_fingerprint": "d3302dd88cdf06ed3159ec542dba3e1b16ed4ffec4fc65780c66fc50c76736ea",
+      "count": 1
+    }
+  ]
+}
