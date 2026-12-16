@@ -17,7 +17,7 @@ import (
 func main() {
 	if err := run(os.Args[1:], os.Stdout); err != nil {
 		_, _ = fmt.Fprintln(os.Stderr, err)
-		os.Exit(1)
+		os.Exit(1) //glippy:ignore-line lifecycle/no-process-control -- command main: the process entrypoint sets the exit status
 	}
 }
 
