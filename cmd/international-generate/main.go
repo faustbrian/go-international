@@ -14,11 +14,11 @@ import (
 )
 
 func main() {
-	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt) //glippy:ignore-line context/no-background -- command main: the process entrypoint owns the root context
 	defer stop()
 
 	if err := generate.RunContext(ctx, os.Args[1:]); err != nil {
 		fmt.Fprintln(os.Stderr, err)
-		os.Exit(1)
+		os.Exit(1) //glippy:ignore-line lifecycle/no-process-control -- command main: the process entrypoint sets the exit status
 	}
 }
