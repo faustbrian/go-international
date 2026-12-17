@@ -12,8 +12,7 @@ returns `github.com/faustbrian/go-validation/v3` validators, so move
 go-validation to `/v3` in the same change. Codes, parsing, wire encodings and
 PostgreSQL text mappings are unchanged. The facades were removed before their
 announced window ended; published v4 releases keep them and remain
-available, and no further v4 releases are planned. The current major's API
-snapshot is `api/v5.txt`.
+available, and no further v4 releases are planned.
 
 ## Version 4 Wire adoption
 
@@ -48,10 +47,8 @@ facade/canonical replacement behavior.
 Canonical and facade package suffixes remain available within `/v4`. The
 documented facade support window remains the longer of 180 days after public
 successor availability and two subsequently published stable root-module minor
-releases; adopting a major does not remove the facades. Released API snapshots
-in `api/baseline.txt`, `api/v2.txt`, and `api/v3.txt` remain unchanged; the
-v4 used `api/v4.txt`. No version-specific source directory or branch
-is required.
+releases; adopting a major does not remove the facades. No version-specific
+source directory or branch is required.
 
 ## Version 3 diagnostic redaction
 
@@ -65,9 +62,7 @@ redacted application errors; package parse failures still match
 `international.ErrInvalid` through `errors.Is`. `FormatFixtureError` replaces
 unrecognized fixture kinds with `value`.
 
-Released v1 and v2 API bytes remain in `api/baseline.txt` and `api/v2.txt`.
-The released v3 API is retained separately in `api/v3.txt`; no
-version-specific source directory or branch is required.
+No version-specific source directory or branch is required.
 
 ## Version 2 module adoption
 
@@ -85,9 +80,7 @@ existing International v1 dependency until those consumers deliberately adopt
 matching major identities. Tools' retained v1 fixture is likewise not evidence
 of v2 adoption. Select public versions from their stable tags and releases.
 
-The released v1 API bytes remain in `api/baseline.txt`; the released v2 API is
-retained separately in `api/v2.txt`. No version-specific source directory or
-branch is required.
+No version-specific source directory or branch is required.
 
 ## Target-oriented adapters within v1
 

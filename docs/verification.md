@@ -81,7 +81,7 @@ module contains no telemetry or logging integration.
 | config | Atomic strict decoding integration test |
 | wire | JSON, XML, YAML, TOML, and MessagePack round trips plus explicit unsupported formats |
 | validation | Parseability rules for every primitive and a distinct valid-phone rule |
-| API compatibility | Pinned `apidiff` comparison against `api/baseline.txt` |
+| API compatibility | Pinned `apidiff` comparison against the pull request base |
 | Dataset compatibility | Schema-1 semantic snapshot and classified JSON diff command |
 
 Core country, currency, language, locale, phone, postal, and subdivision
@@ -91,15 +91,13 @@ dependency direction.
 
 ## Quality and performance report
 
-Ordinary `make check` and `make ci` use bounded local checks. The explicit full
-assurance contract is `make check-full`, including online specification checks;
-advisory nilness analysis is owned by the shared tool. Full selected gates
-include formatting, vet, Staticcheck, strict
-golangci-lint, the full suite, exact production coverage, race, deterministic
-generation, semantic drift, provenance and licenses, mutation analysis,
-documentation, API compatibility, vulnerability scanning, workflow linting,
-the six configured native fuzz targets, and benchmarks. NilAway currently
-completes without findings.
+`scripts/check.sh` runs the same checks as CI: vet, the full suite with race
+detection, glippy (including its NilAway-derived nil-flow rule),
+vulnerability scanning and gosec. CI also runs deterministic generation and
+semantic drift (`scripts/check-generated.sh`), provenance and licenses
+(`scripts/check-provenance.sh`), documentation (`scripts/check-docs.sh`), API
+compatibility against the pull request base, and a fuzz smoke for the six
+configured native fuzz targets.
 
 ### Mutation report
 

@@ -44,9 +44,6 @@ classification procedure are in the [dataset report](docs/dataset-report.md).
 The requirement-to-test mapping, resource budgets, and local gate evidence are
 in the [verification report](docs/verification.md). Observable interpretations
 are recorded in the [specification decision register](docs/specification-decisions.md).
-Shared construction, ownership, lifecycle, and composition expectations are in
-the versioned [Golib ecosystem index](https://raw.githubusercontent.com/faustbrian/go-library-tools/531e4db50fd81a7201257a7b488a0cf22d333aca/docs/ecosystem/README.md)
-and its [Foundations family](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/design-language.md#package-families-and-selection).
 
 The module is stable and active and requires Go 1.27.0 or newer. Its APIs are
 stateless: callers retain all configuration, buffers, pgx maps, and validation
@@ -65,7 +62,7 @@ calling adapter's `ErrUnsupportedFormat` sentinel.
 | `currency` | ISO 4217 alphabetic and numeric identities |
 | `phone`, `postal` | Bounded, privacy-safe phone and country-bound postal values |
 | `adapters/postgres` | pgx text registration on a caller-owned type map |
-| `adapters/validation` | Pure International rules for Golib Validation |
+| `adapters/validation` | Pure International rules for go-validation |
 | `adapters/wire` | Strict bounded JSON, XML, YAML, TOML, and MessagePack dispatch |
 | `internationaltest` | Test-only governed fixtures and assertions |
 
@@ -86,8 +83,3 @@ integration, migration, and operations guidance.
 ## Documentation navigation
 
 [Complete documentation map](docs/README.md#complete-documentation-map) · [Current source package map](docs/package-map.md)
-
-Use the [versioned ecosystem entry](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem) for package
-selection. The [frozen compatibility cohort](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/compatibility-sets.md)
-is separate from current package releases and unpublished source changes.
-Adopting them does not silently update that cohort.

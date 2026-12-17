@@ -2,23 +2,18 @@
 
 [Documentation index](README.md) · [Repository entry](../README.md)
 
-Lookups use immutable generated maps and require no network. Benchmark with the
-shared tooling benchmark gate; protect regressions by comparing `ns/op`,
+Lookups use immutable generated maps and require no network. Benchmark with
+`go test -bench`; protect regressions by comparing `ns/op`,
 allocations, and bulk conversion throughput on the same Go version and
 hardware. Phone parsing is intentionally heavier than fixed-code lookup.
 
 ## Local verification
 
-`make check` and `make ci` use the public pinned verifier's bounded local route.
-Use `make check-full` for full assurance and online specification checks. Its
-selected gates include formatting, vet, Staticcheck, strict golangci-lint,
-tests, exact
-coverage, race detection, generated-data drift, provenance and license checks,
-reviewed mutation checks, documentation, API compatibility, vulnerability
-scanning, workflow linting, fuzz smoke, and benchmarks. NilAway runs separately
-as an explicitly advisory signal. The generated-data, provenance, and
-documentation checks remain package-owned operations in
-`verification/package.mk`; all other gates are owned by the shared tool.
+`scripts/check.sh` runs the same checks as CI: vet, tests with race
+detection, glippy, vulnerability scanning and gosec. CI also runs the
+package-owned generated-data, provenance and documentation checks
+(`scripts/check-generated.sh`, `scripts/check-provenance.sh` and
+`scripts/check-docs.sh`), API compatibility and a fuzz smoke.
 
 The generated-data operation acquires checksum-pinned authoritative inputs. Its
 requests have a fixed timeout and inherit command-interrupt cancellation;

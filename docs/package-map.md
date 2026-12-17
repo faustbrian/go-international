@@ -15,8 +15,8 @@ Typed, immutable international identifiers and metadata for Go services. Countri
 | --- | --- |
 | [`github.com/faustbrian/go-international/v5`](../case.go) | Use for shared international status, parse-error, resource-limit, Unicode normalization, and dataset-diff contracts. |
 | [`github.com/faustbrian/go-international/v5/adapters/postgres`](../adapters/postgres/postgres.go) | Use to register International scalar values as PostgreSQL text on caller-owned pgx type maps. |
-| [`github.com/faustbrian/go-international/v5/adapters/validation`](../adapters/validation/validation.go) | Use to validate International string values through the Golib Validation contract. |
-| [`github.com/faustbrian/go-international/v5/adapters/wire`](../adapters/wire/wire.go) | Use to encode and decode International values through strict bounded Golib wire formats. |
+| [`github.com/faustbrian/go-international/v5/adapters/validation`](../adapters/validation/validation.go) | Use to validate International string values through the go-validation contract. |
+| [`github.com/faustbrian/go-international/v5/adapters/wire`](../adapters/wire/wire.go) | Use to encode and decode International values through strict bounded go-wire formats. |
 | [`github.com/faustbrian/go-international/v5/country`](../country/doc.go) | Use for immutable ISO 3166 country identifiers, explicit historic-status policy, canonicalization, and display metadata. |
 | [`github.com/faustbrian/go-international/v5/currency`](../currency/doc.go) | Use for immutable ISO 4217 currency identifiers, numeric mappings, minor-unit metadata, and explicit historic-status policy. |
 | [`github.com/faustbrian/go-international/v5/internationaltest`](../internationaltest/fixtures.go) | Use only in tests for governed international fixtures and reusable assertions. |

@@ -1,6 +1,6 @@
 # Documentation
 
-[Repository entry](../README.md) · [Versioned ecosystem](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem)
+[Repository entry](../README.md)
 
 ## Getting started
 
@@ -44,7 +44,6 @@
 - [Data provenance and compatibility](provenance.md) — `docs/provenance.md`
 - [Five-minute quickstarts](quickstart.md) — `docs/quickstart.md`
 - [API and standards reference](reference.md) — `docs/reference.md`
-- [Source documentation audit](source-documentation-audit.md) — `docs/source-documentation-audit.md`
 - [Specification decisions](specification-decisions.md) — `docs/specification-decisions.md`
 - [International v4 and v5 security supplement](threat-model-v4.md) — `docs/threat-model-v4.md`
 - [International threat model](threat-model.md) — `docs/threat-model.md`
