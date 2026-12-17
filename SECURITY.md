@@ -4,9 +4,8 @@ Report vulnerabilities through the
 [private GitHub security-advisory workflow](https://github.com/faustbrian/go-international/security/advisories/new).
 Do not include real phone numbers, postal codes, credentials, or customer data.
 
-Severity classification, acknowledgement and remediation targets, embargo
-handling, advisories, and coordinated releases follow the shared
-[ecosystem vulnerability-management policy](https://github.com/faustbrian/go-library-tools/blob/main/docs/ecosystem/security/vulnerability-management.md).
+Maintainers assess severity, coordinate a fix and publish a GitHub
+security advisory for confirmed vulnerabilities.
 
 The [current threat-model supplement](docs/threat-model-v4.md), whose v5 row
 records the facade removal and the Validation v3 move, and

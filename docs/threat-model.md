@@ -7,8 +7,7 @@
 Model version: 1. Reviewed source boundary: International `v3.0.0`, commit
 `36c54fea1e040d757af0e7d927f2e4aeb02883f5`, module
 `github.com/faustbrian/go-international/v3`, Go 1.27.0. The
-[module manifest](../go.mod) and [package inventory](../modules.json) define
-the dependency and package boundary. This document describes that source;
+[module manifest](../go.mod) defines the dependency and package boundary. This document describes that source;
 it does not change parsing, dependency pins, or release behavior.
 
 The [current v4 supplement](threat-model-v4.md), which also covers v5, records subsequent changes and

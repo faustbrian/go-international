@@ -12,8 +12,8 @@
 | `phone` | E.164 and libphonenumber metadata | bounded parseable numbers |
 | `postal` | country-contextual opaque value; optional pinned syntax validation | bounded UTF-8 without controls |
 | `adapters/postgres` | pgx integration | eleven International scalar types registered as PostgreSQL text |
-| `adapters/validation` | Golib Validation integration | twelve pure synchronous parser-backed string rules |
-| `adapters/wire` | Golib Wire integration | bounded JSON, XML, YAML, TOML, and MessagePack dispatch |
+| `adapters/validation` | go-validation integration | twelve pure synchronous parser-backed string rules |
+| `adapters/wire` | go-wire integration | bounded JSON, XML, YAML, TOML, and MessagePack dispatch |
 
 Country, subdivision, currency, language and locale `Parse` preserve accepted
 identifier spelling. Phone parsing instead snapshots provider-normalized identity

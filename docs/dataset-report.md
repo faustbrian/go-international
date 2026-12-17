@@ -30,9 +30,10 @@ For an update, preserve the old snapshot, regenerate the tables and snapshot,
 then run:
 
 ```sh
-make -f verification/package.mk dataset-diff BEFORE=/tmp/international-before.json \
-  AFTER=data/dataset-snapshot.json
-make check-full
+go run ./cmd/international-dataset-review -before /tmp/international-before.json \
+  -after data/dataset-snapshot.json
+scripts/check-generated.sh
+scripts/check-provenance.sh
 ```
 
 Attach the JSON diff to review and update this report and `CHANGELOG.md` with
